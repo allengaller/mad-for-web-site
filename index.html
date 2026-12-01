@@ -3,107 +3,276 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MAD · My Apex Destination — 极速本地 wiki 多源阅读框架</title>
-  <meta name="description" content="MAD（My Apex Destination，我最终的目的地 / 我的巅峰归宿）：单一 Go 二进制的本地 wiki 多源阅读框架。秒级索引、毫秒检索、双击即用、零运行时依赖。">
+  <title>MAD · My Apex Destination｜本地 wiki 多源阅读框架</title>
+  <meta name="description" content="MAD（My Apex Destination）：单一 Go 二进制的本地 wiki 多源阅读框架。秒级索引，毫秒检索，双击即用，零运行时依赖。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="MAD · My Apex Destination">
-  <meta property="og:description" content="极速的本地 wiki 多源阅读框架：秒级索引、毫秒检索、双击即用、零依赖。">
+  <meta property="og:description" content="极速的本地 wiki 多源阅读框架：秒级索引，毫秒检索，双击即用，零依赖。">
   <meta property="og:image" content="https://allengaller.github.io/mad-for-web-site/assets/reader-console.png">
   <meta property="og:url" content="https://allengaller.github.io/mad-for-web-site/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9a441'/%3E%3Ctext x='32' y='42' font-family='-apple-system,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23201a0d'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23d9a441'/%3E%3Ctext x='32' y='44' font-family='-apple-system,sans-serif' font-size='32' font-weight='700' text-anchor='middle' fill='%23201a0d'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./base.css">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="./">
-      <span class="logo">M</span>
-      <span>MAD <span class="dim">My Apex Destination</span></span>
-    </a>
-    <nav>
-      <a href="#why">为什么</a>
-      <a href="#how">怎么用</a>
-      <a href="https://allengaller.github.io/mad-for-web/">在线体验</a>
-      <a class="gh" href="https://github.com/allengaller/mad-for-web">GitHub ↗</a>
-    </nav>
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-meta">
+        <span class="num">SHEET 01 / 2026</span>
+        <nav aria-label="主导航">
+          <a href="#spec">规格</a>
+          <a href="#system">系统</a>
+          <a href="#install">安装</a>
+          <a href="https://github.com/allengaller/mad-for-web">GitHub</a>
+        </nav>
+      </div>
+      <p class="wordmark"><span class="mark" aria-hidden="true">M</span>MAD</p>
+      <div class="rule-heavy" aria-hidden="true"></div>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow">MAD = My Apex Destination｜我最终的目的地 / 我的巅峰归宿</p>
-      <h1>把散落的知识库，<br>读成一个世界。</h1>
-      <p class="lead">极速的本地 wiki 多源阅读框架——左侧「产 / 学 / 研」多源一键切换，秒级索引、毫秒级检索、双击即读。<b>单一 Go 二进制，零运行时依赖，零构建链。</b></p>
-      <div class="cta">
-        <a class="btn primary" href="https://allengaller.github.io/mad-for-web/">在线体验 →</a>
-        <a class="btn" href="https://github.com/allengaller/mad-for-web">GitHub · Star</a>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1 id="hero-title">11,533 个文件，<br>0.5 秒读完。</h1>
+        <p class="lead">本地 wiki 多源阅读框架：四个源，一个 Go 二进制，全量索引 0.5 秒。</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="https://allengaller.github.io/mad-for-web/">在线体验</a>
+          <a class="btn btn--quiet" href="https://github.com/allengaller/mad-for-web">GitHub 仓库</a>
+        </div>
+        <p class="hero-meta"><span class="num">MAD</span> = My Apex Destination（我最终的目的地，我的巅峰归宿）</p>
+        <p class="hero-install num">go install github.com/allengaller/mad-for-web/cmd/mad@latest</p>
       </div>
-      <p class="hint">public 仓库 · MIT License · <code>go install github.com/allengaller/mad-for-web/cmd/mad@latest</code></p>
-    </section>
 
-    <figure class="shot">
-      <img src="./assets/reader-console.png" alt="MAD 阅读器：产业图谱节点页，带元信息徽章与目录树" loading="eager">
-      <figcaption>产业图谱节点页：单标题、元信息徽章、目录树「概览」入口、右侧文章目录</figcaption>
-    </figure>
-
-    <section id="why" class="why">
-      <h2>为什么是 MAD</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>多源统一阅读</h3>
-          <p>产 / 学 / 研 / 禅——多个 wiki 仓库、任意 Markdown 目录树，各挂一个标签，点击即切换，检索词跨源保持。源接线全部在 <code>mad.json</code>，随改随用。</p>
-        </article>
-        <article class="card">
-          <h3>秒级索引 · 毫秒检索</h3>
-          <p>本机 4 源 1.1 万+ 文件，全量构建约 <b>0.5s</b>，增量零变更 &lt;30ms；万级页面检索实测 <b>p95 ≈5ms</b>（预算 &lt;10ms，进回归门禁）。</p>
-        </article>
-        <article class="card">
-          <h3>双击即用 · 零依赖</h3>
-          <p>一个静态二进制内嵌阅读器：<code>mad build</code> 后双击产物即可离线阅读（file://），不装 Node、不装 Python、不跑服务。</p>
-        </article>
-        <article class="card">
-          <h3>双轨内容</h3>
-          <p>Markdown 客户端渲染（可直嵌 HTML/SVG/Canvas）；原生 HTML 页一等公民——原样服务、iframe 嵌入、全屏接管。高表现力产物与知识页同树同搜索。</p>
-        </article>
-      </div>
-      <figure class="shot small">
-        <img src="./assets/reader-wiki.png" alt="MAD 阅读器：知识库页面，左侧目录树与文章目录" loading="lazy">
-        <figcaption>知识库页：键盘流阅读（/ 检索 · ↑↓ · Enter · Esc）与文章目录</figcaption>
+      <figure class="hero-plate">
+        <div class="plate">
+          <img src="./assets/reader-console.png" width="1440" height="1000" alt="MAD 阅读器打开产业图谱节点页：左侧目录树带概览入口，中间文章目录，正文顶部有层与成熟度徽章" fetchpriority="high">
+        </div>
+        <div class="dim" aria-hidden="true"><span class="dim-val num">1440 px</span></div>
+        <p class="sysline" aria-label="系统数据流：四个源经 mad build 生成 mad-data，由 reader 阅读">
+          <span class="num">产 学 研 禅</span><span class="arrow" aria-hidden="true">→</span><span class="num">mad build</span><span class="arrow" aria-hidden="true">→</span><span class="num">mad-data</span><span class="arrow" aria-hidden="true">→</span><span class="num">reader</span>
+        </p>
+        <figcaption>产业图谱节点页，实拍于 1440 px 视口</figcaption>
       </figure>
-    </section>
+    </div>
+  </section>
 
-    <section id="how" class="how">
-      <h2>三步开始</h2>
-      <ol class="steps">
-        <li>
-          <h3>安装</h3>
-          <pre><code>go install github.com/allengaller/mad-for-web/cmd/mad@latest</code></pre>
-        </li>
-        <li>
-          <h3>注册源并索引</h3>
-          <pre><code>mad source add 学 ~/path/to/your/wiki
-mad build   # 秒级索引 → mad-data/</code></pre>
-        </li>
-        <li>
-          <h3>打开阅读</h3>
-          <pre><code>mad open    # build + serve + 打开浏览器</code></pre>
-          <p class="dim">或直接双击 <code>mad-data/app/index.html</code>，离线可用。</p>
-        </li>
-      </ol>
-    </section>
+  <section class="scope" id="spec">
+    <div class="container">
+      <div class="scope-head">
+        <h2>四个源，一个二进制</h2>
+        <p class="scope-line">装好就是完整的阅读器，不需要 Node、Python 或任何服务。</p>
+      </div>
+      <dl class="scope-grid">
+        <div class="cell">
+          <dt>平台</dt>
+          <dd>macOS、Linux、Windows，goreleaser 构建</dd>
+        </div>
+        <div class="cell">
+          <dt>安装</dt>
+          <dd>go install，或 Releases 取二进制</dd>
+        </div>
+        <div class="cell">
+          <dt>运行时</dt>
+          <dd>零依赖，阅读器内嵌在二进制里</dd>
+        </div>
+        <div class="cell">
+          <dt>离线</dt>
+          <dd>双击产物即可读，走 file://</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 
-    <section class="quote">
-      <blockquote>「通过 agent vibe 认知，学习知识，研究行业。」<br><span>— MAD 的一个使用场景：把三份各自生长的知识库，读成一套完整的认知地图。</span></blockquote>
-    </section>
-  </main>
+  <section class="system" id="system">
+    <div class="container">
+      <div class="system-head">
+        <h2>一张图纸，读完整个系统</h2>
+        <p class="system-line">四个源只读挂入，构建产物落盘后由阅读器直接读取。</p>
+      </div>
+      <figure class="schematic">
+        <svg viewBox="0 0 1200 440" role="img" aria-labelledby="sys-title sys-desc">
+          <title id="sys-title">MAD 系统数据流</title>
+          <desc id="sys-desc">产、学、研、禅四个源目录，经 mad build 写入 mad-data（index、tree、inverted、pages），阅读器从 mad-data 读取；Markdown 页客户端渲染，原生 HTML 页原样服务；产物可双击走 file://，也可由 mad serve 提供 watch 热刷新。</desc>
+          <defs>
+            <marker id="tick-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </marker>
+          </defs>
+          <rect x="0" y="0" width="1200" height="440" fill="none" stroke="currentColor" stroke-opacity="0.18"/>
+          <g class="s-grid" aria-hidden="true"></g>
 
-  <footer>
-    <span>MAD · My Apex Destination</span>
-    <span>
-      <a href="https://github.com/allengaller/mad-for-web">GitHub</a> ·
-      <a href="https://allengaller.github.io/mad-for-web/">Live Demo</a> ·
-      <a href="https://github.com/allengaller/mad-for-web#readme">文档</a> ·
-      MIT License
-    </span>
+          <g class="s-node">
+            <rect x="24" y="64" width="200" height="248" fill="none" stroke="currentColor"/>
+            <text x="40" y="92" class="s-label">源（只读）</text>
+            <text x="40" y="132" class="s-mono">产 / console</text>
+            <text x="40" y="164" class="s-mono">学 / wiki</text>
+            <text x="40" y="196" class="s-mono">研 / 20_论文精读</text>
+            <text x="40" y="228" class="s-mono">禅 / zenx-database</text>
+            <text x="40" y="286" class="s-label">mad.json 注册</text>
+          </g>
+
+          <line x1="224" y1="188" x2="292" y2="188" stroke="currentColor" marker-end="url(#tick-arrow)"/>
+
+          <g class="s-node">
+            <rect x="292" y="96" width="196" height="184" fill="none" stroke="currentColor"/>
+            <text x="308" y="124" class="s-label">索引器</text>
+            <text x="308" y="166" class="s-mono">mad build</text>
+            <text x="308" y="198" class="s-label">扫描，隔离坏文件</text>
+            <text x="308" y="228" class="s-label">倒排，分片</text>
+            <text x="308" y="258" class="s-label">原子写</text>
+          </g>
+
+          <line x1="488" y1="188" x2="556" y2="188" stroke="currentColor" marker-end="url(#tick-arrow)"/>
+
+          <g class="s-node">
+            <rect x="556" y="64" width="268" height="248" fill="none" stroke="currentColor"/>
+            <text x="572" y="92" class="s-label">产物（可重建）</text>
+            <text x="572" y="132" class="s-mono">mad-data/index.js</text>
+            <text x="572" y="160" class="s-mono">mad-data/tree.js</text>
+            <text x="572" y="188" class="s-mono">mad-data/inverted.js</text>
+            <text x="572" y="216" class="s-mono">mad-data/pages/*.js</text>
+            <text x="572" y="244" class="s-mono">mad-data/app/</text>
+            <text x="572" y="286" class="s-label">协议 protocol 2</text>
+          </g>
+
+          <line x1="824" y1="188" x2="892" y2="188" stroke="currentColor" marker-end="url(#tick-arrow)"/>
+
+          <g class="s-node">
+            <rect x="892" y="64" width="284" height="248" fill="none" stroke="currentColor"/>
+            <text x="908" y="92" class="s-label">阅读器（内嵌）</text>
+            <text x="908" y="132" class="s-mono">md → 渲染</text>
+            <text x="908" y="164" class="s-mono">HTML → 原样</text>
+            <text x="908" y="196" class="s-label">目录树，检索，目录</text>
+            <text x="908" y="228" class="s-label">深链 #p / #read</text>
+            <text x="908" y="286" class="s-label">file:// 或 mad serve</text>
+          </g>
+
+          <line x1="1034" y1="312" x2="1034" y2="356" stroke="currentColor" marker-end="url(#tick-arrow)"/>
+          <g class="s-node s-delivery">
+            <rect x="892" y="356" width="284" height="56" fill="none" stroke="currentColor"/>
+            <text x="908" y="380" class="s-mono">双击离线</text>
+            <text x="1080" y="380" class="s-mono">serve + SSE</text>
+          </g>
+        </svg>
+        <svg class="schematic-mobile" viewBox="0 0 400 740" role="img" aria-labelledby="sysm-title sysm-desc">
+          <title id="sysm-title">MAD 系统数据流（竖排）</title>
+          <desc id="sysm-desc">产、学、研、禅四个源目录，经 mad build 写入 mad-data（index、tree、inverted、pages），阅读器从 mad-data 读取；Markdown 页客户端渲染，原生 HTML 页原样服务；产物可双击走 file://，也可由 mad serve 提供 watch 热刷新。</desc>
+          <marker id="tick-arrow-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </marker>
+          <rect x="16" y="16" width="368" height="150" fill="none" stroke="currentColor"/>
+          <text x="32" y="44" class="s-label">源（只读）</text>
+          <text x="32" y="76" class="s-mono">产 / 学 / 研 / 禅</text>
+          <text x="32" y="104" class="s-label">mad.json 注册，各挂一个目录</text>
+          <text x="32" y="132" class="s-label">构建时只读扫描</text>
+          <line x1="200" y1="166" x2="200" y2="192" stroke="currentColor" marker-end="url(#tick-arrow-m)"/>
+          <rect x="16" y="196" width="368" height="110" fill="none" stroke="currentColor"/>
+          <text x="32" y="224" class="s-label">索引器</text>
+          <text x="32" y="252" class="s-mono">mad build</text>
+          <text x="32" y="280" class="s-label">扫描，隔离坏文件，倒排，分片</text>
+          <line x1="200" y1="306" x2="200" y2="332" stroke="currentColor" marker-end="url(#tick-arrow-m)"/>
+          <rect x="16" y="336" width="368" height="120" fill="none" stroke="currentColor"/>
+          <text x="32" y="364" class="s-label">产物（可重建）</text>
+          <text x="32" y="392" class="s-mono">mad-data/index.js</text>
+          <text x="32" y="416" class="s-mono">mad-data/pages/*.js</text>
+          <text x="32" y="444" class="s-label">协议 protocol 2</text>
+          <line x1="200" y1="456" x2="200" y2="482" stroke="currentColor" marker-end="url(#tick-arrow-m)"/>
+          <rect x="16" y="486" width="368" height="120" fill="none" stroke="currentColor"/>
+          <text x="32" y="514" class="s-label">阅读器（内嵌）</text>
+          <text x="32" y="542" class="s-mono">md -> 渲染 / HTML -> 原样</text>
+          <text x="32" y="570" class="s-label">目录树，检索，文章目录</text>
+          <text x="32" y="596" class="s-label">深链 #p / #read</text>
+          <line x1="200" y1="606" x2="200" y2="632" stroke="currentColor" marker-end="url(#tick-arrow-m)"/>
+          <rect x="16" y="636" width="368" height="86" fill="none" stroke="currentColor"/>
+          <text x="32" y="664" class="s-label">交付</text>
+          <text x="32" y="692" class="s-mono">双击 file://</text>
+          <text x="32" y="712" class="s-mono">mad serve + SSE</text>
+        </svg>
+        <figcaption>四源经 mad build 写入 mad-data，阅读器直接读取；Markdown 渲染，原生 HTML 原样服务。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="register">
+    <div class="container">
+      <h2>四件事，四个数</h2>
+      <table class="drawing-register">
+        <thead>
+          <tr><th scope="col" class="no">编号</th><th scope="col">能力</th><th scope="col">做法</th><th scope="col">实际</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">01</td><td class="cap">多源切换</td><td>产、学、研、禅各挂一个 wiki，点击即换，检索词保持</td><td class="num">4 源</td></tr>
+          <tr><td class="num">02</td><td class="cap">秒级索引</td><td>万级文件一次扫完，增量只处理变更</td><td class="num">0.5 s / 24 ms</td></tr>
+          <tr><td class="num">03</td><td class="cap">毫秒检索</td><td>倒排一级返回，摘要线性兜底</td><td class="num">p95 5 ms</td></tr>
+          <tr><td class="num">04</td><td class="cap">双轨内容</td><td>Markdown 渲染，原生 HTML 原样服务，同树同搜索</td><td class="num">md + HTML</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="measures">
+    <div class="container">
+      <h2>两个数，实测</h2>
+      <div class="dim-pair">
+        <figure class="dimfig">
+          <p class="dimfig-value"><span class="num">0.5</span><span class="dimfig-unit num">s</span></p>
+          <div class="dimfig-line" aria-hidden="true"><span class="dimfig-mark"></span></div>
+          <div class="dimfig-ends num"><span>0</span><span>0.5 s</span></div>
+          <figcaption>全量索引，11,533 个文件、四个源；零变更增量 24 ms。</figcaption>
+        </figure>
+        <figure class="dimfig">
+          <p class="dimfig-value"><span class="num">5</span><span class="dimfig-unit num">ms</span></p>
+          <div class="dimfig-line dimfig-line--budget" aria-hidden="true"><span class="dimfig-mark"></span></div>
+          <div class="dimfig-ends num"><span>0</span><span>10 ms 预算</span></div>
+          <figcaption>检索 p95，9,974 页真实语料，查询到出结果。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" id="install">
+    <div class="container close-grid">
+      <div class="close-text">
+        <h2>一行命令，四源开读</h2>
+        <pre class="install"><code>go install github.com/allengaller/mad-for-web/cmd/mad@latest
+mad source add 学 ~/path/to/your/wiki
+mad open</code></pre>
+        <p class="close-note">从 GitHub Releases 取三平台二进制也一样。</p>
+        <div class="close-actions">
+          <a class="btn btn--primary" href="https://allengaller.github.io/mad-for-web/">在线体验</a>
+          <a class="btn btn--quiet" href="https://github.com/allengaller/mad-for-web">GitHub 仓库</a>
+        </div>
+      </div>
+      <figure class="close-plate">
+        <div class="plate">
+          <img src="./assets/reader-wiki.png" width="1440" height="1000" alt="MAD 阅读器打开知识库页面：左侧目录树，正文前有文章目录，页面渲染了表格与代码块">
+        </div>
+        <figcaption>知识库页，键盘流与文章目录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <div class="container">
+      <div class="colophon-top">
+        <p class="signoff">把散落的知识库，读成一个世界。</p>
+        <nav class="colophon-links" aria-label="页脚">
+          <a href="https://github.com/allengaller/mad-for-web">GitHub</a>
+          <a href="https://allengaller.github.io/mad-for-web/">Live Demo</a>
+          <a href="https://github.com/allengaller/mad-for-web#readme">文档</a>
+        </nav>
+      </div>
+      <div class="colophon-bottom">
+        <span class="num">SHEET 01 / 2026</span>
+        <span>MIT License</span>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
